@@ -4,7 +4,6 @@
   "package": "sircow.macesplus.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "BuiltInRegistriesMixin",
     "ItemCooldownsMixin",
     "ItemMixin",
     "LivingEntityMixin",
