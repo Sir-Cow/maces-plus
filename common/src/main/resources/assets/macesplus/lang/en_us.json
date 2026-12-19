@@ -1,8 +1,10 @@
 {
   "enchantment.macesplus.blustering": "Blustering",
   "enchantment.macesplus.collision": "Collision",
+  "enchantment.macesplus.blustering.desc": "Launches a wind charge in front of the user.",
+  "enchantment.macesplus.collision.desc": "Increases damage dealt to entities affected by the mace's smash attack.",
 
-  "gamerule.minecraft.mace_player_knockback": "Mace knockback affects players",
+  "gamerule.macesplus.mace_player_knockback": "Mace knockback affects players",
 
   "info.macesplus.conflict": "%s is incompatible with %s. Remove one of them."
 }
