@@ -1,6 +1,12 @@
 ## 🔨 Maces+
 **This mod gives the mace much more consistency in a survival context by giving it slight buffs as well as introducing new enchantments that can recontextualize the mace's purpose.**
 
+## 🖥️ Download
+
+| Modrinth | CurseForge |
+|:---:|:---:|
+| <div align="center">[![Modrinth Downloads](https://img.shields.io/modrinth/dt/HlmGh1QT?logo=modrinth)](https://modrinth.com/project/HlmGh1QT)</div> | <div align="center">[![CurseForge Downloads](https://cf.way2muchnoise.eu/full_1750400.svg)](https://www.curseforge.com/minecraft/mc-mods/maces-plus)</div> |
+
 ### ⬆️ Mace Changes
 - Increased the weight of heavy cores from ominous vaults from 1 → 2
 
