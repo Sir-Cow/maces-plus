@@ -4,13 +4,18 @@
   "package": "sircow.macesplus.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ItemCooldownsMixin",
+    "GameRulesAccessor",
+    "GameRulesBooleanValueAccessor",
     "ItemMixin",
     "LivingEntityMixin",
     "MaceItemAccessor",
-    "MaceItemMixin"
+    "MaceItemMixin",
+    "ServerPlayerGameModeMixin"
   ],
-  "client": [],
+  "client": [
+    "GuiGraphicsMixin",
+    "MultiPlayerGameModeMixin"
+  ],
   "server": [],
   "injectors": {
     "defaultRequire": 1

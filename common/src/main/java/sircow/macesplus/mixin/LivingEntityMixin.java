@@ -1,13 +1,11 @@
 package sircow.macesplus.mixin;
 
 import net.minecraft.core.Holder;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.component.UseCooldown;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import org.spongepowered.asm.mixin.Mixin;
@@ -29,9 +27,7 @@ public class LivingEntityMixin {
             if (stack.isEmpty()) continue;
 
             if (EnchantmentHelper.getItemEnchantmentLevel(blustering, stack) > 0) {
-                UseCooldown useCooldown = stack.get(DataComponents.USE_COOLDOWN);
-                if (useCooldown != null && useCooldown.cooldownGroup().isPresent()) player.getCooldowns().removeCooldown(useCooldown.cooldownGroup().get());
-                else player.getCooldowns().removeCooldown(player.getCooldowns().getCooldownGroup(stack));
+                player.getCooldowns().removeCooldown(stack.getItem());
             }
         }
     }

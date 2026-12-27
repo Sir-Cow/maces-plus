@@ -8,8 +8,7 @@ version = "${version}"
 displayName = "${mod_name}"
 updateJSONURL = "https://api.modrinth.com/updates/HlmGh1QT/forge_updates.json?neoforge=only"
 displayURL = "https://teampreserved.com/maces-plus"
-iconFile = "icon.png"
-bannerFile = "icon.png"
+logoFile = "icon.png"
 credits = "${credits}"
 authors = "${mod_author}"
 description = '''${description}'''
@@ -20,7 +19,7 @@ config = "${mod_id}.neoforge.mixins.json"
 [[dependencies.${mod_id}]]
 modId = "neoforge"
 type = "required"
-versionRange = "[${neoforge_version},)"
+versionRange = "${neoforge_version_range}"
 ordering = "NONE"
 side = "BOTH"
 [[dependencies.${mod_id}]]

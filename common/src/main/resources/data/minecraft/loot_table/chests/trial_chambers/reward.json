@@ -2,6 +2,7 @@
   "type": "minecraft:chest",
   "pools": [
     {
+      "bonus_rolls": 0.0,
       "entries": [
         {
           "type": "minecraft:loot_table",
@@ -17,6 +18,7 @@
       "rolls": 1
     },
     {
+      "bonus_rolls": 0.0,
       "entries": [
         {
           "type": "minecraft:loot_table",
@@ -30,6 +32,7 @@
       }
     },
     {
+      "bonus_rolls": 0.0,
       "conditions": [
         {
           "chance": 0.25,
